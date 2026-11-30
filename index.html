@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>ПЛАСТИКА — AR-выставка авторских 3D-скульптур</title>
+  <meta name="description" content="WebAR-выставка авторских скульптур: каталог работ с просмотром в 3D и размещением в дополненной реальности прямо в браузере смартфона.">
+  <meta name="theme-color" content="#f8f4ee">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,300;0,400;0,500;1,300&family=Manrope:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script type="module" src="vendor/model-viewer.min.js"></script>
+  <script src="vendor/qrcode.js" defer></script>
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="logo" href="#/" aria-label="На главную — каталог выставки">
+      <img src="assets/icon.svg" alt="" width="30" height="30">
+      <span class="logo-text">Пластика<em>AR-выставка</em></span>
+    </a>
+    <nav class="topnav" aria-label="Основная навигация">
+      <a href="#/" data-nav="catalog">Каталог</a>
+      <a href="#/help" data-nav="help">Как работает AR</a>
+    </nav>
+  </header>
+
+  <main id="app" tabindex="-1">
+    <p class="loading">Загрузка экспозиции…</p>
+  </main>
+
+  <footer class="footer">
+    <p>«Пластика» — WebAR-выставка авторских 3D-скульптур · курсовая работа по дисциплине «Разработка кроссплатформенных приложений дополненной реальности»</p>
+    <p>3D и AR: &lt;model-viewer&gt; (Google, BSD-3-Clause) · демонстрационные модели сгенерированы процедурно</p>
+  </footer>
+</body>
+</html>
